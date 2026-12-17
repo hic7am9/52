@@ -1,0 +1,17 @@
+{
+  "projectId": "73675694",
+  "functions": {
+    "export-ical": {
+      "hasChanged": false,
+      "hash": "cef612360070b535e2dcead81ca4a7e1b255b64eabac2c4c7c00b3dd5703167b"
+    },
+    "send-invite-email": {
+      "hasChanged": false,
+      "hash": "2703d435efbbfda76efaccb5cea2c307c12e1d319c21f6e62645cad6466a8d14"
+    },
+    "sync-ical": {
+      "hasChanged": false,
+      "hash": "a35ba4b3d65d4b07189a0de053553df617456dc7082b4f16c314e3e73aa6a6dc"
+    }
+  }
+}
